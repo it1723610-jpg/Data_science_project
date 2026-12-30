@@ -23,7 +23,7 @@
 3. حطه داخل نفس مجلد المشروع بجانب النوتبوك.
 
 ## 3) ملفات المشروع
-- `student_performance_project.ipynb` — نس
+- `student_performance_project.ipynb` 
 - `README.md` — شرح المشروع
 - `requirements.txt` — المكتبات المطلوبة
 
